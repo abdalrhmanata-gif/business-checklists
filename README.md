@@ -60,7 +60,7 @@ Every checklist here also runs free on **[ZAVQERA](https://zavqera.com/checklist
 - your client gets one link with proof of every step;
 - a checklist can repeat itself every day, week or month.
 
-ZAVQERA also works inside ChatGPT, Claude and Gemini: see [zavqera.com/ai](https://zavqera.com/ai).
+ZAVQERA is listed in [Claude's connector directory](https://claude.ai/directory/connectors/zavqera) and [ChatGPT's app directory](https://chatgpt.com/plugins/plugin_asdk_app_6b06be9879a48191875b5f3a7dd41f1b), so you can turn any plan from a chat into one of these checklists. More: [zavqera.com/ai](https://zavqera.com/ai?utm_source=github&utm_medium=library).
 
 ## Contributing
 
