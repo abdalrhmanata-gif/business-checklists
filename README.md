@@ -2,46 +2,46 @@
 
 Twelve practical checklists for small teams: onboarding, offboarding, month-end close, cleaning, inspections and more. Each step says **who owns it**, **when it is due** and **what proof to keep**, so anyone can check the work later.
 
-Free to use, copy and adapt under [CC BY 4.0](LICENSE). Plain Markdown: paste them into Notion, Google Docs, a wiki or your own tool.
+Free to use, copy and adapt under [CC BY 4.0](LICENSE). Plain Markdown: paste them into Notion, Google Docs, a wiki or your own tool. Prefer a spreadsheet? Every checklist is also a ready-made **Excel file** that opens in Google Sheets too, with a status dropdown, late steps in red and a warning when a step is marked done without proof.
 
 ## The checklists
 
 ### People and HR
 
-| Checklist | Steps | For |
-|---|---|---|
-| [Employee onboarding](checklists/employee-onboarding-checklist.md) | 10 | Owners and operations leads who hire a few people a year and want every new hire to get the same, complete start. |
-| [Employee offboarding](checklists/employee-offboarding-checklist.md) | 9 | Small business owners and managers when someone resigns, is let go or finishes a fixed-term contract. |
-| [Access review](checklists/quarterly-access-review-checklist.md) | 8 | Owners, office managers and IT providers responsible for who can log in to what. |
+| Checklist | Steps | For | Excel |
+|---|---|---|---|
+| [Employee onboarding](checklists/employee-onboarding-checklist.md) | 10 | Owners and operations leads who hire a few people a year and want every new hire to get the same, complete start. | [Download](https://github.com/abdalrhmanata-gif/business-checklists/raw/main/excel/employee-onboarding-checklist.xlsx) |
+| [Employee offboarding](checklists/employee-offboarding-checklist.md) | 9 | Small business owners and managers when someone resigns, is let go or finishes a fixed-term contract. | [Download](https://github.com/abdalrhmanata-gif/business-checklists/raw/main/excel/employee-offboarding-checklist.xlsx) |
+| [Access review](checklists/quarterly-access-review-checklist.md) | 8 | Owners, office managers and IT providers responsible for who can log in to what. | [Download](https://github.com/abdalrhmanata-gif/business-checklists/raw/main/excel/quarterly-access-review-checklist.xlsx) |
 
 ### Clients and projects
 
-| Checklist | Steps | For |
-|---|---|---|
-| [Client onboarding](checklists/client-onboarding-checklist.md) | 9 | Agencies, consultants and freelancers starting work with a new client. |
-| [Project handoff](checklists/project-handoff-checklist.md) | 10 | Agencies, studios, consultants and freelancers finishing a project for a client. |
-| [Website launch](checklists/website-launch-checklist.md) | 12 | Agencies, freelancers and in-house teams launching a new or rebuilt website. |
+| Checklist | Steps | For | Excel |
+|---|---|---|---|
+| [Client onboarding](checklists/client-onboarding-checklist.md) | 9 | Agencies, consultants and freelancers starting work with a new client. | [Download](https://github.com/abdalrhmanata-gif/business-checklists/raw/main/excel/client-onboarding-checklist.xlsx) |
+| [Project handoff](checklists/project-handoff-checklist.md) | 10 | Agencies, studios, consultants and freelancers finishing a project for a client. | [Download](https://github.com/abdalrhmanata-gif/business-checklists/raw/main/excel/project-handoff-checklist.xlsx) |
+| [Website launch](checklists/website-launch-checklist.md) | 12 | Agencies, freelancers and in-house teams launching a new or rebuilt website. | [Download](https://github.com/abdalrhmanata-gif/business-checklists/raw/main/excel/website-launch-checklist.xlsx) |
 
 ### Finance and admin
 
-| Checklist | Steps | For |
-|---|---|---|
-| [Month-end close](checklists/month-end-close-checklist.md) | 11 | Bookkeepers, accountants and owners who close the books for one business or many clients. |
-| [Vendor onboarding](checklists/vendor-onboarding-checklist.md) | 8 | Owners, office managers and bookkeepers who set up new suppliers, contractors and software vendors. |
+| Checklist | Steps | For | Excel |
+|---|---|---|---|
+| [Month-end close](checklists/month-end-close-checklist.md) | 11 | Bookkeepers, accountants and owners who close the books for one business or many clients. | [Download](https://github.com/abdalrhmanata-gif/business-checklists/raw/main/excel/month-end-close-checklist.xlsx) |
+| [Vendor onboarding](checklists/vendor-onboarding-checklist.md) | 8 | Owners, office managers and bookkeepers who set up new suppliers, contractors and software vendors. | [Download](https://github.com/abdalrhmanata-gif/business-checklists/raw/main/excel/vendor-onboarding-checklist.xlsx) |
 
 ### Operations and cleaning
 
-| Checklist | Steps | For |
-|---|---|---|
-| [Opening and closing](checklists/restaurant-opening-closing-checklist.md) | 10 | Owners, managers and shift leads of restaurants, cafés, bakeries and bars. |
-| [Cleaning schedule](checklists/kitchen-cleaning-schedule.md) | 10 | Restaurant and café owners, kitchen managers, cleaning teams and office managers. |
-| [Turnover cleaning](checklists/short-stay-turnover-cleaning-checklist.md) | 10 | Hosts, co-hosts, cleaning teams and property managers of short-stay rentals. |
+| Checklist | Steps | For | Excel |
+|---|---|---|---|
+| [Opening and closing](checklists/restaurant-opening-closing-checklist.md) | 10 | Owners, managers and shift leads of restaurants, cafés, bakeries and bars. | [Download](https://github.com/abdalrhmanata-gif/business-checklists/raw/main/excel/restaurant-opening-closing-checklist.xlsx) |
+| [Cleaning schedule](checklists/kitchen-cleaning-schedule.md) | 10 | Restaurant and café owners, kitchen managers, cleaning teams and office managers. | [Download](https://github.com/abdalrhmanata-gif/business-checklists/raw/main/excel/kitchen-cleaning-schedule.xlsx) |
+| [Turnover cleaning](checklists/short-stay-turnover-cleaning-checklist.md) | 10 | Hosts, co-hosts, cleaning teams and property managers of short-stay rentals. | [Download](https://github.com/abdalrhmanata-gif/business-checklists/raw/main/excel/short-stay-turnover-cleaning-checklist.xlsx) |
 
 ### Property
 
-| Checklist | Steps | For |
-|---|---|---|
-| [Move-in and move-out inspection](checklists/move-in-move-out-inspection-checklist.md) | 8 | Landlords and property managers handing a rental to a tenant or getting it back. |
+| Checklist | Steps | For | Excel |
+|---|---|---|---|
+| [Move-in and move-out inspection](checklists/move-in-move-out-inspection-checklist.md) | 8 | Landlords and property managers handing a rental to a tenant or getting it back. | [Download](https://github.com/abdalrhmanata-gif/business-checklists/raw/main/excel/move-in-move-out-inspection-checklist.xlsx) |
 
 ## How to use them
 
