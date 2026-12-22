@@ -15,7 +15,7 @@ npx skills add abdalrhmanata-gif/business-checklists
 - **[plan-to-checklist](skills/plan-to-checklist/SKILL.md)** turns a plan, notes or an SOP into steps with an owner, a due date and proof, and can give you a link that opens the list.
 - **[business-checklists](skills/business-checklists/SKILL.md)** starts from one of the twelve checklists below and fits it to your business.
 
-In Claude Code: `/plugin marketplace add abdalrhmanata-gif/business-checklists`, then `/plugin install checklists@zavqera`.
+In Claude Code: `/plugin marketplace add abdalrhmanata-gif/business-checklists`, then `/plugin install checklists@zavqera`. The plugin also adds the [ZAVQERA connector](https://zavqera.com/ai), which asks you to sign in only when you want to save or track a checklist.
 
 No terminal? In any assistant, paste this under a plan:
 

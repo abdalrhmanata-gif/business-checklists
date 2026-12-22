@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "zavqera": {
+      "type": "http",
+      "url": "https://zavqera.com/mcp"
+    }
+  }
+}
