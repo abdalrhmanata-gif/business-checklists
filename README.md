@@ -4,6 +4,23 @@ Twelve practical checklists for small teams: onboarding, offboarding, month-end 
 
 Free to use, copy and adapt under [CC BY 4.0](LICENSE). Plain Markdown: paste them into Notion, Google Docs, a wiki or your own tool. Prefer a spreadsheet? Every checklist is also a ready-made **Excel file** that opens in Google Sheets too, with a status dropdown, late steps in red and a warning when a step is marked done without proof.
 
+## Use them in your AI assistant
+
+Two free skills in this repository work in Claude Code, Codex, Cursor, GitHub Copilot, Gemini CLI and other agents that read `SKILL.md`:
+
+```bash
+npx skills add abdalrhmanata-gif/business-checklists
+```
+
+- **[plan-to-checklist](skills/plan-to-checklist/SKILL.md)** turns a plan, notes or an SOP into steps with an owner, a due date and proof, and can give you a link that opens the list.
+- **[business-checklists](skills/business-checklists/SKILL.md)** starts from one of the twelve checklists below and fits it to your business.
+
+In Claude Code: `/plugin marketplace add abdalrhmanata-gif/business-checklists`, then `/plugin install checklists@zavqera`.
+
+No terminal? In any assistant, paste this under a plan:
+
+> Turn this plan into a checklist link. Fill in this address with a short title and the steps, and give it to me as one link I can click: `https://zavqera.com/make?title=TITLE&steps=STEP|STEP|STEP`. Write + for spaces, separate the steps with |, and leave out &, # and brackets.
+
 ## The checklists
 
 ### People and HR

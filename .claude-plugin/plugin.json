@@ -1,0 +1,9 @@
+{
+  "name": "checklists",
+  "description": "Turn any plan into a checklist with an owner, a due date and proof on every step, or start from twelve ready-made business checklists.",
+  "version": "1.0.0",
+  "author": { "name": "ZAVQERA", "email": "hello@zavqera.com" },
+  "homepage": "https://zavqera.com/ai",
+  "repository": "https://github.com/abdalrhmanata-gif/business-checklists",
+  "license": "CC-BY-4.0"
+}

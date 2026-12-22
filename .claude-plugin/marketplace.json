@@ -1,0 +1,17 @@
+{
+  "name": "zavqera",
+  "owner": { "name": "ZAVQERA", "email": "hello@zavqera.com" },
+  "metadata": { "description": "Checklists with an owner, a due date and proof on every step." },
+  "plugins": [
+    {
+      "name": "checklists",
+      "source": "./",
+      "description": "Turn any plan into a checklist with an owner, a due date and proof on every step, or start from twelve ready-made business checklists.",
+      "version": "1.0.0",
+      "author": { "name": "ZAVQERA", "email": "hello@zavqera.com" },
+      "homepage": "https://zavqera.com/ai",
+      "license": "CC-BY-4.0",
+      "keywords": ["checklist", "sop", "project-management", "onboarding", "operations"]
+    }
+  ]
+}
